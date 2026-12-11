@@ -1,245 +1,259 @@
 
 const affiliateLink =
-  'https://04ec1wndu618wf1hrlik7cvldi.hop.clickbank.net'
+  "https://04ec1wndu618wf1hrlik7cvldi.hop.clickbank.net";
 
 const ingredients = [
-  'Yamabushitake (Lion’s Mane)',
-  'Premium Spirulina',
-  'Moringa Extract',
-  'Heritage Tamarind Extract',
-  'French Maritime Pine Bark Extract',
-  'Pure Chlorella',
-  'Elder Mahogany Neem',
-  'Ginkgo Biloba',
-  'Bacopa Monnieri',
-]
+  "Yamabushitake (Lion’s Mane)",
+  "Premium Spirulina",
+  "Moringa Extract",
+  "Heritage Tamarind Extract",
+  "French Maritime Pine Bark Extract",
+  "Pure Chlorella",
+  "Elder Mahogany Neem",
+  "Ginkgo Biloba",
+  "Bacopa Monnieri",
+];
 
 function App() {
   return (
-    <main className="min-h-screen bg-[#f7f6f2] text-[#252820]">
-
-      <header className="border-b border-[#e8e6dc] bg-white">
+    <div className="min-h-screen bg-[#f8faf7] text-[#24352b]">
+      {/* HEADER */}
+      <header className="border-b border-green-900/10 bg-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
-          <a href="#" className="text-xl font-bold tracking-tight">
-            Pineal Guardian <span className="text-[#71815c]">X</span>
+          <a
+            href="#home"
+            className="text-xl font-bold tracking-tight text-green-900"
+          >
+            Pineal Guardian X
           </a>
-
-          <a href="#overview" className="text-sm font-medium text-gray-600 hover:text-black">
-            Product Overview
-          </a>
-        </div>
-      </header>
-
-      <section className="relative overflow-hidden">
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-2 md:py-28">
-
-          <div>
-            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#71815c]">
-              Independent Product Review
-            </span>
-
-            <h1 className="mt-6 text-4xl font-semibold leading-tight md:text-6xl">
-              A Closer Look at Pineal Guardian X
-            </h1>
-
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-gray-600">
-              Exploring the formula, ingredients, product
-              information and important considerations before
-              making a purchase.
-            </p>
-
-            <div className="mt-9 flex flex-wrap gap-4">
-              <a
-                href="#overview"
-                className="rounded-lg bg-[#526746] px-7 py-4 font-semibold text-white transition hover:bg-[#405438]"
-              >
-                Explore the Product
-              </a>
-
-              <a
-                href="#ingredients"
-                className="rounded-lg border border-[#526746] px-7 py-4 font-semibold text-[#526746] transition hover:bg-white"
-              >
-                View Ingredients
-              </a>
-            </div>
-
-            <p className="mt-5 text-xs text-gray-500">
-              Independent information. Not medical advice.
-            </p>
-          </div>
-
-          <div className="flex min-h-[320px] items-center justify-center rounded-3xl bg-[#e9eadf] p-10">
-            <div className="max-w-sm text-center">
-              <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-white text-4xl shadow-sm">
-                ✦
-              </div>
-              <p className="mt-6 text-2xl font-semibold">
-                Pineal Guardian X
-              </p>
-              <p className="mt-2 text-sm text-gray-600">
-                Liquid dietary supplement
-              </p>
-              <p className="mt-5 text-xs text-gray-500">
-                Product details should be checked against the
-                manufacturer's current information.
-              </p>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      <section id="overview" className="bg-white py-20">
-        <div className="mx-auto max-w-4xl px-6">
-
-          <div className="text-center">
-            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#71815c]">
-              Product Information
-            </span>
-
-            <h2 className="mt-4 text-3xl font-semibold md:text-4xl">
-              What Is Pineal Guardian X?
-            </h2>
-          </div>
-
-          <p className="mx-auto mt-7 max-w-3xl text-center leading-8 text-gray-600">
-            According to the seller, Pineal Guardian X is a
-            liquid dietary supplement featuring a blend of
-            plant-based and mushroom ingredients. The product
-            is marketed for adults interested in general
-            wellness.
-          </p>
-
-          <div className="mt-12 grid gap-5 sm:grid-cols-3">
-            <div className="rounded-2xl bg-[#f7f6f2] p-6 text-center">
-              <p className="text-sm text-gray-500">Product format</p>
-              <p className="mt-2 font-semibold">Liquid drops</p>
-            </div>
-
-            <div className="rounded-2xl bg-[#f7f6f2] p-6 text-center">
-              <p className="text-sm text-gray-500">Bottle size</p>
-              <p className="mt-2 font-semibold">2 fl oz / 60 mL</p>
-            </div>
-
-            <div className="rounded-2xl bg-[#f7f6f2] p-6 text-center">
-              <p className="text-sm text-gray-500">Listed formula</p>
-              <p className="mt-2 font-semibold">9 ingredients</p>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      <section id="ingredients" className="py-20">
-        <div className="mx-auto max-w-5xl px-6">
-
-          <div className="text-center">
-            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#71815c]">
-              Formula Overview
-            </span>
-
-            <h2 className="mt-4 text-3xl font-semibold md:text-4xl">
-              Ingredients Listed by the Seller
-            </h2>
-
-            <p className="mx-auto mt-4 max-w-2xl text-gray-600">
-              These are the nine ingredients identified in the
-              seller's published product information.
-            </p>
-          </div>
-
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {ingredients.map((ingredient, index) => (
-              <div
-                key={ingredient}
-                className="flex items-center gap-4 rounded-xl border border-[#e8e6dc] bg-white p-5"
-              >
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#e9eadf] font-semibold text-[#526746]">
-                  {String(index + 1).padStart(2, '0')}
-                </span>
-
-                <span className="font-medium">{ingredient}</span>
-              </div>
-            ))}
-          </div>
-
-          <p className="mt-6 text-sm leading-relaxed text-gray-500">
-            Note: Individual ingredient amounts are not clearly
-            disclosed in the product information reviewed.
-            Check the product label for complete details.
-          </p>
-
-        </div>
-      </section>
-
-      <section className="bg-[#e9eadf] py-20">
-        <div className="mx-auto max-w-4xl px-6 text-center">
-
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#526746]">
-            Before You Buy
-          </span>
-
-          <h2 className="mt-4 text-3xl font-semibold">
-            Make an Informed Decision
-          </h2>
-
-          <p className="mx-auto mt-5 max-w-2xl leading-7 text-gray-700">
-            Review the complete ingredient list, serving
-            instructions, current pricing and refund terms
-            before placing an order.
-          </p>
 
           <a
             href={affiliateLink}
             target="_blank"
-            rel="noopener noreferrer sponsored"
-            className="mt-8 inline-block rounded-lg bg-[#526746] px-9 py-4 font-semibold text-white transition hover:bg-[#405438]"
+            rel="noopener noreferrer"
+            className="rounded-full bg-green-800 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-green-900"
           >
-            Visit the Official Website
-          </a>
-
-          <p className="mt-4 text-xs text-gray-600">
-            This is an affiliate link. We may earn a commission
-            if you make a purchase, at no additional cost to you.
-          </p>
-
-        </div>
-      </section>
-
-      <footer className="bg-[#252820] px-6 py-12 text-center text-sm text-gray-300">
-        <p className="font-semibold text-white">
-          Pineal Guardian X — Independent Information
-        </p>
-
-        <div className="mt-5 flex flex-wrap justify-center gap-6">
-          <a href="/privacy.html" className="hover:text-white">
-            Privacy Policy
-          </a>
-          <a href="/disclaimer.html" className="hover:text-white">
-            Disclaimer
-          </a>
-          <a href="/affiliate-disclosure.html" className="hover:text-white">
-            Affiliate Disclosure
+            Discover More
           </a>
         </div>
+      </header>
 
-        <p className="mx-auto mt-7 max-w-3xl text-xs leading-6 text-gray-400">
-          This website is independently operated and is not
-          affiliated with or endorsed by the product manufacturer.
-          Dietary supplements are not intended to diagnose,
-          treat, cure or prevent any disease. Individual results
-          may vary. Consult a qualified healthcare professional
-          before using supplements.
-        </p>
+      {/* HERO */}
+      <main>
+        <section
+          id="home"
+          className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 md:grid-cols-2 md:py-24"
+        >
+          <div>
+            <span className="mb-5 inline-block rounded-full bg-green-100 px-4 py-2 text-sm font-medium text-green-800">
+              Product Overview
+            </span>
 
-        <p className="mt-6 text-xs text-gray-500">
-          © 2026 Pineal Guardian X Information. All rights reserved.
-        </p>
+            <h1 className="text-4xl font-bold leading-tight tracking-tight text-green-950 md:text-5xl">
+              A Closer Look at Pineal Guardian X
+            </h1>
+
+            <p className="mt-6 text-lg leading-8 text-gray-600">
+              Discover Pineal Guardian X, a liquid dietary supplement
+              featuring a blend of botanical ingredients and extracts.
+            </p>
+
+            <p className="mt-4 leading-7 text-gray-600">
+              Explore its ingredients, learn more about the product, and
+              visit the official website for additional information.
+            </p>
+
+            <a
+              href={affiliateLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-8 inline-flex rounded-full bg-green-800 px-8 py-4 font-semibold text-white shadow-lg shadow-green-900/10 transition hover:-translate-y-1 hover:bg-green-900"
+            >
+              Visit Official Website
+              <span className="ml-2">→</span>
+            </a>
+
+            <p className="mt-4 text-xs text-gray-500">
+              Individual results may vary. See the official website for
+              product details.
+            </p>
+          </div>
+
+          <div className="flex justify-center rounded-3xl bg-white p-6 shadow-xl shadow-green-950/5">
+            <img
+              src="/images/pineal%20guardian%20oficial%20image.avif"
+              alt="Pineal Guardian X official product image"
+              className="max-h-[480px] w-full object-contain"
+            />
+          </div>
+        </section>
+
+        {/* PRODUCT OVERVIEW */}
+        <section className="bg-white py-20">
+          <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 md:grid-cols-2">
+            <div className="flex justify-center">
+              <img
+                src="/images/pineal%20guardian%20individual%20image.avif"
+                alt="Pineal Guardian X product presentation"
+                className="max-h-[420px] w-full rounded-2xl object-contain"
+              />
+            </div>
+
+            <div>
+              <span className="text-sm font-semibold uppercase tracking-widest text-green-700">
+                About the product
+              </span>
+
+              <h2 className="mt-3 text-3xl font-bold text-green-950 md:text-4xl">
+                Getting to Know Pineal Guardian X
+              </h2>
+
+              <p className="mt-6 leading-8 text-gray-600">
+                Pineal Guardian X is presented as a liquid dietary
+                supplement containing a combination of botanical
+                ingredients and plant extracts.
+              </p>
+
+              <p className="mt-4 leading-8 text-gray-600">
+                If you are considering this product, take a closer look
+                at its ingredient list, directions, and information
+                provided by the manufacturer.
+              </p>
+
+              <a
+                href={affiliateLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-8 inline-flex rounded-full border border-green-800 px-7 py-3 font-semibold text-green-800 transition hover:bg-green-800 hover:text-white"
+              >
+                Learn More
+              </a>
+            </div>
+          </div>
+        </section>
+
+        {/* INGREDIENTS */}
+        <section className="bg-[#f1f6f0] py-20">
+          <div className="mx-auto max-w-4xl px-6">
+            <div className="text-center">
+              <span className="text-sm font-semibold uppercase tracking-widest text-green-700">
+                Product composition
+              </span>
+
+              <h2 className="mt-3 text-3xl font-bold text-green-950 md:text-4xl">
+                A Look at the Ingredients
+              </h2>
+
+              <p className="mx-auto mt-5 max-w-2xl leading-7 text-gray-600">
+                The product information lists a selection of botanical
+                ingredients and extracts. Here are some of the ingredients
+                featured in its formulation.
+              </p>
+            </div>
+
+            <div className="mt-12 grid gap-4 sm:grid-cols-2">
+              {ingredients.map((ingredient, index) => (
+                <div
+                  key={ingredient}
+                  className="flex items-center gap-4 rounded-xl border border-green-900/10 bg-white p-5 shadow-sm"
+                >
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-green-100 font-semibold text-green-800">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+
+                  <span className="font-medium text-gray-700">
+                    {ingredient}
+                  </span>
+                </div>
+              ))}
+            </div>
+
+            <p className="mt-8 text-center text-sm text-gray-500">
+              Please check the official product label for the complete
+              and most up-to-date ingredient information.
+            </p>
+          </div>
+        </section>
+
+        {/* CTA */}
+        <section className="bg-green-950 px-6 py-20 text-center text-white">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="text-3xl font-bold md:text-4xl">
+              Want to Learn More About Pineal Guardian X?
+            </h2>
+
+            <p className="mt-5 leading-7 text-green-100/80">
+              Visit the official website to review the product details,
+              available options, and additional information.
+            </p>
+
+            <a
+              href={affiliateLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-8 inline-flex rounded-full bg-white px-9 py-4 font-bold text-green-950 transition hover:-translate-y-1 hover:bg-green-100"
+            >
+              Visit Official Website →
+            </a>
+          </div>
+        </section>
+      </main>
+
+      {/* FOOTER */}
+      <footer className="bg-white px-6 py-10">
+        <div className="mx-auto max-w-6xl">
+          <div className="flex flex-col items-center justify-between gap-5 border-b border-gray-200 pb-7 text-center md:flex-row md:text-left">
+            <span className="text-lg font-bold text-green-900">
+              Pineal Guardian X
+            </span>
+
+            <nav className="flex flex-wrap justify-center gap-5 text-sm text-gray-500">
+              <a href="/privacy.html" className="hover:text-green-800">
+                Privacy Policy
+              </a>
+
+              <a
+                href="/disclaimer.html"
+                className="hover:text-green-800"
+              >
+                Disclaimer
+              </a>
+
+              <a
+                href="/affiliate-disclosure.html"
+                className="hover:text-green-800"
+              >
+                Affiliate Disclosure
+              </a>
+            </nav>
+          </div>
+
+          <div className="pt-7 text-center text-xs leading-6 text-gray-500">
+            <p>
+              This website is an independent affiliate page and is not
+              the official Pineal Guardian X website.
+            </p>
+
+            <p className="mt-2">
+              As an affiliate, we may earn a commission from qualifying
+              purchases made through links on this page.
+            </p>
+
+            <p className="mt-2">
+              This product is not intended to diagnose, treat, cure,
+              or prevent any disease. Always consult a qualified
+              healthcare professional before using dietary supplements.
+            </p>
+
+            <p className="mt-5">
+              © {new Date().getFullYear()} Pineal Guardian X. All rights
+              reserved.
+            </p>
+          </div>
+        </div>
       </footer>
-
-    </main>
-  )
+    </div>
+  );
 }
 
-export default App
+export default App;
